@@ -5,10 +5,11 @@ import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import MotionRoot from "@/components/ScrollProgress";
 
 export default function Home() {
   return (
-    <>
+    <MotionRoot>
       <Navbar />
       <main>
         <Hero />
@@ -18,6 +19,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </>
+    </MotionRoot>
   );
 }
