@@ -16,8 +16,11 @@ export const translations = {
     },
     projects: {
       title: "Selected projects",
-      lead: "Five live products, from AI platforms to security consoles.",
+      lead: "Web apps, security tools and systems projects, from AI platforms to a compiler.",
       visit: "Visit live site",
+      code: "View on GitHub",
+      more: "Show more",
+      filters: { all: "All", web: "Web & AI", security: "Security", systems: "Systems & Networks" },
     },
     skills: {
       title: "Skills & Technologies",
@@ -50,8 +53,11 @@ export const translations = {
     },
     projects: {
       title: "Ausgewählte Projekte",
-      lead: "Fünf Live-Produkte, von KI-Plattformen bis zu Security-Konsolen.",
+      lead: "Web-Apps, Sicherheitstools und Systemprojekte, von KI-Plattformen bis zum Compiler.",
       visit: "Live-Seite besuchen",
+      code: "Auf GitHub ansehen",
+      more: "Mehr anzeigen",
+      filters: { all: "Alle", web: "Web & KI", security: "Sicherheit", systems: "Systeme & Netzwerke" },
     },
     skills: {
       title: "Kenntnisse & Technologien",
