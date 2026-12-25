@@ -19,6 +19,7 @@ module.exports = {
           cyan: "#4ce0d2",
           violet: "#9b8cff",
           amber: "#ffb454",
+          emerald: "#34d399",
         },
       },
       fontFamily: {

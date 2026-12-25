@@ -54,6 +54,23 @@
     background-size: 44px 44px;
   }
 
+  .spotlight {
+    position: relative;
+  }
+  .spotlight::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+    background: radial-gradient(420px circle at var(--x) var(--y), rgba(76, 224, 210, 0.08), transparent 60%);
+  }
+  .spotlight:hover::after {
+    opacity: 1;
+  }
+
   .text-balance {
     text-wrap: balance;
   }
