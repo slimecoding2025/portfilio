@@ -15,6 +15,12 @@ export const skillsData = [
     items: ["Node.js", "Express", "PostgreSQL", "REST APIs", "Prisma"],
   },
   {
+    id: "systems",
+    label: { en: "Systems & Security", de: "Systeme & Sicherheit" },
+    accent: "emerald",
+    items: ["Python", "Rust", "Linux", "Networking", "SQLite"],
+  },
+  {
     id: "ai-tools",
     label: { en: "AI & Tooling", de: "KI & Werkzeuge" },
     accent: "amber",
@@ -23,6 +29,6 @@ export const skillsData = [
 ];
 
 export const statsData = [
-  { value: "5+", label: { en: "Live projects shipped", de: "Live-Projekte veröffentlicht" } },
+  { value: "25+", label: { en: "Projects built", de: "Entwickelte Projekte" } },
   { value: "3", label: { en: "Languages spoken", de: "Gesprochene Sprachen" } },
 ];

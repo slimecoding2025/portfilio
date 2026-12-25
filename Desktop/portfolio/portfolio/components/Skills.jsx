@@ -9,6 +9,7 @@ const dotColor = {
   cyan: "bg-signal-cyan",
   violet: "bg-signal-violet",
   amber: "bg-signal-amber",
+  emerald: "bg-signal-emerald",
 };
 
 export default function Skills() {
@@ -27,7 +28,7 @@ export default function Skills() {
           {t.skills.lead}
         </motion.h2>
 
-        <motion.div {...revealUp} className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-3">
+        <motion.div {...revealUp} className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {skillsData.map((group) => (
             <div
               key={group.id}
