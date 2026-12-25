@@ -3,7 +3,218 @@
 
 export const projectsData = [
   {
+    id: "yomnova",
+    name: "YOMNOVA",
+    group: "systems",
+    image: "/covers/yomnova.png",
+    category: { en: "Programming Language & Compiler", de: "Programmiersprache & Compiler" },
+    description: {
+      en: "An experimental language for networking and defensive security, with a compiler written in Rust, a bytecode VM and a web playground.",
+      de: "Eine experimentelle Sprache für Netzwerke und defensive Sicherheit mit in Rust geschriebenem Compiler, Bytecode-VM und Web-Playground.",
+    },
+    url: "https://yomnova.onrender.com",
+    tags: ["Rust", "Compiler", "Bytecode VM", "React"],
+    accent: "amber",
+  },
+  {
+    id: "novacloud",
+    name: "NOVACLOUD",
+    group: "systems",
+    image: "/covers/novacloud.png",
+    category: { en: "Cloud Management Platform", de: "Cloud-Management-Plattform" },
+    description: {
+      en: "One API and web console for compute, storage, networking and identity, built on free local software. Pre-alpha.",
+      de: "Eine API und Web-Konsole für Compute, Speicher, Netzwerk und Identitäten auf Basis freier, lokaler Software. Pre-Alpha.",
+    },
+    url: "https://github.com/slimecoding2025/Novacloud",
+    tags: ["Python", "FastAPI", "PostgreSQL", "React", "Docker"],
+    accent: "cyan",
+  },
+  {
+    id: "traceforge",
+    name: "TraceForge",
+    group: "security",
+    image: "/covers/traceforge.png",
+    category: { en: "Security Investigation Workbench", de: "Workbench für Sicherheitsuntersuchungen" },
+    description: {
+      en: "A defensive workbench for investigating Linux authentication logs and security events, made for students and junior SOC analysts.",
+      de: "Eine defensive Workbench zur Untersuchung von Linux-Authentifizierungslogs und Sicherheitsereignissen für Lernende und Junior-SOC-Analysten.",
+    },
+    url: "https://github.com/slimecoding2025/traceforge",
+    tags: ["TypeScript", "React", "Three.js", "Log Analysis"],
+    accent: "emerald",
+  },
+  {
+    id: "cybernova",
+    name: "CYBERNOVA",
+    group: "security",
+    image: "/covers/cybernova.png",
+    category: { en: "Multi-Agent Cloud Security", de: "Multi-Agenten-Cloud-Sicherheit" },
+    description: {
+      en: "Eight specialised agents analyse uploaded inventories, scan reports and logs; defensive actions are only proposed and need human approval.",
+      de: "Acht spezialisierte Agenten analysieren hochgeladene Inventare, Scan-Berichte und Logs; Abwehrmaßnahmen werden nur vorgeschlagen und brauchen eine menschliche Freigabe.",
+    },
+    url: "https://github.com/slimecoding2025/cybernova",
+    tags: ["Python", "AI Agents", "OpenRouter", "RBAC"],
+    accent: "violet",
+  },
+  {
+    id: "aegisos",
+    name: "AegisOS",
+    group: "security",
+    image: "/covers/aegisos.png",
+    category: { en: "Security Linux Distribution", de: "Linux-Distribution für Sicherheit" },
+    description: {
+      en: "A Debian 13 based distribution for defensive security and education with its own tool manager and hardening commands. Pre-alpha.",
+      de: "Eine auf Debian 13 basierende Distribution für defensive Sicherheit und Lehre mit eigenem Tool-Manager und Härtungsbefehlen. Pre-Alpha.",
+    },
+    url: "https://github.com/slimecoding2025/AegisOS",
+    tags: ["Debian", "Python", "live-build", "Hardening"],
+    accent: "cyan",
+  },
+  {
+    id: "axiomre",
+    name: "AxiomRE",
+    group: "security",
+    image: "/covers/axiomre.png",
+    category: { en: "Reverse-Engineering Platform", de: "Reverse-Engineering-Plattform" },
+    description: {
+      en: "Static analysis of binaries: hashes, format detection, PE/ELF metadata and evidence-linked findings, with optional AI review. Early MVP.",
+      de: "Statische Analyse von Binärdateien: Hashes, Formaterkennung, PE/ELF-Metadaten und belegte Befunde mit optionaler KI-Prüfung. Frühes MVP.",
+    },
+    url: "https://github.com/slimecoding2025/axiomre",
+    tags: ["Python", "PE / ELF", "Static Analysis"],
+    accent: "amber",
+  },
+  {
+    id: "aegismind-x",
+    name: "AegisMind X",
+    group: "security",
+    image: "/covers/aegismind-x.png",
+    category: { en: "AI Security Operations Center", de: "KI-Security-Operations-Center" },
+    description: {
+      en: "A SOC dashboard with AI-assisted threat analysis.",
+      de: "Ein SOC-Dashboard mit KI-gestützter Bedrohungsanalyse.",
+    },
+    url: "https://aegismindx.vercel.app/",
+    tags: ["React", "Express", "Gemini API", "TypeScript"],
+    accent: "violet",
+  },
+  {
+    id: "nexus-zero",
+    name: "NEXUS ZERO",
+    group: "systems",
+    image: "/covers/nexus-zero.png",
+    category: { en: "Infrastructure Intelligence", de: "Infrastruktur-Intelligenz" },
+    description: {
+      en: "A typed graph model of infrastructure with change-impact analysis, written as Rust library crates. Pre-alpha foundation.",
+      de: "Ein typisiertes Graphmodell der Infrastruktur mit Analyse der Änderungsauswirkungen als Rust-Bibliotheken. Pre-Alpha-Grundlage.",
+    },
+    url: "https://github.com/slimecoding2025/nexus-zero",
+    tags: ["Rust", "Graph Model", "Impact Analysis"],
+    accent: "emerald",
+  },
+  {
+    id: "netpulse",
+    name: "netpulse",
+    group: "systems",
+    image: "/covers/netpulse.png",
+    category: { en: "Service Monitor", de: "Dienstüberwachung" },
+    description: {
+      en: "Checks TCP services and websites, keeps history in SQLite, raises alerts on state changes and serves a small dashboard.",
+      de: "Prüft TCP-Dienste und Webseiten, speichert den Verlauf in SQLite, meldet Statuswechsel und liefert ein kleines Dashboard.",
+    },
+    url: "https://github.com/slimecoding2025/netpulse",
+    tags: ["Python", "SQLite", "Monitoring"],
+    accent: "cyan",
+  },
+  {
+    id: "minidns",
+    name: "minidns",
+    group: "systems",
+    image: "/covers/minidns.png",
+    category: { en: "DNS Server", de: "DNS-Server" },
+    description: {
+      en: "A small DNS server written from scratch: local names, forwarding and TTL-aware caching.",
+      de: "Ein kleiner, selbst geschriebener DNS-Server: lokale Namen, Weiterleitung und TTL-basiertes Caching.",
+    },
+    url: "https://github.com/slimecoding2025/minidns",
+    tags: ["Python", "DNS", "UDP Sockets"],
+    accent: "violet",
+  },
+  {
+    id: "linaudit",
+    name: "linaudit",
+    group: "security",
+    image: "/covers/linaudit.png",
+    category: { en: "Linux Security Audit", de: "Linux-Sicherheitsaudit" },
+    description: {
+      en: "A read-only audit of SSH settings, accounts, permissions and risky ports with a score and suggested fixes.",
+      de: "Ein rein lesendes Audit von SSH-Einstellungen, Konten, Rechten und riskanten Ports mit Punktzahl und Lösungsvorschlägen.",
+    },
+    url: "https://github.com/slimecoding2025/linaudit",
+    tags: ["Python", "Linux", "Hardening"],
+    accent: "emerald",
+  },
+  {
+    id: "ipam",
+    name: "IPAM",
+    group: "systems",
+    image: "/covers/ipam.png",
+    category: { en: "IP Address Management", de: "IP-Adressverwaltung" },
+    description: {
+      en: "Manages subnets and address allocations through a REST API and a web page, rejecting overlapping networks.",
+      de: "Verwaltet Subnetze und Adressvergaben über eine REST-API und eine Webseite und lehnt überlappende Netze ab.",
+    },
+    url: "https://github.com/slimecoding2025/ipam",
+    tags: ["Python", "REST API", "SQLite", "Subnetting"],
+    accent: "amber",
+  },
+  {
+    id: "miniweb",
+    name: "miniweb",
+    group: "systems",
+    image: "/covers/miniweb.png",
+    category: { en: "HTTP Server", de: "HTTP-Server" },
+    description: {
+      en: "An HTTP/1.1 server written directly on sockets with a thread pool, keep-alive and safe static file serving.",
+      de: "Ein direkt auf Sockets geschriebener HTTP/1.1-Server mit Thread-Pool, Keep-Alive und sicherem Ausliefern statischer Dateien.",
+    },
+    url: "https://github.com/slimecoding2025/miniweb",
+    tags: ["Python", "HTTP", "Sockets"],
+    accent: "cyan",
+  },
+  {
+    id: "netkit",
+    name: "netkit",
+    group: "systems",
+    image: "/covers/netkit.png",
+    category: { en: "Network Toolkit", de: "Netzwerk-Werkzeuge" },
+    description: {
+      en: "A command-line tool for subnet calculations, subnet splitting and TCP port checks.",
+      de: "Ein Kommandozeilenwerkzeug für Subnetzberechnung, Netzaufteilung und TCP-Port-Prüfungen.",
+    },
+    url: "https://github.com/slimecoding2025/netkit",
+    tags: ["Python", "CLI", "IPv4"],
+    accent: "violet",
+  },
+  {
+    id: "bac-countdown-bot",
+    name: "Bac Countdown Bot",
+    group: "web",
+    image: "/covers/bac-countdown-bot.png",
+    category: { en: "Discord Bot", de: "Discord-Bot" },
+    description: {
+      en: "A Discord bot that posts the time left until the Tunisian Baccalauréat every 12 hours.",
+      de: "Ein Discord-Bot, der alle 12 Stunden die verbleibende Zeit bis zum tunesischen Abitur postet.",
+    },
+    url: "https://github.com/slimecoding2025/boot",
+    tags: ["Python", "discord.py"],
+    accent: "amber",
+  },
+  {
     id: "pagecraft-ai",
+    group: "web",
     name: "PageCraft AI",
     image: "/pagecraft.png",
     category: { 
@@ -20,6 +231,7 @@ export const projectsData = [
   },
   {
     id: "memora",
+    group: "web",
     name: "MEMORA",
     image: "/memora.png", 
     category: { 
@@ -36,6 +248,7 @@ export const projectsData = [
   },
   {
     id: "breachmind",
+    group: "security",
     name: "BreachMind",
     image: "/breach.png", 
     category: { 
@@ -52,6 +265,7 @@ export const projectsData = [
   },
   {
     id: "omnidraft-ai",
+    group: "web",
     name: "OmniDraft AI",
     image: "/omnidarf.png", 
     category: { 
@@ -68,6 +282,7 @@ export const projectsData = [
   },
   {
     id: "venturemind-ai",
+    group: "web",
     name: "VentureMind AI",
     image: "/venture.png", 
     category: { 
@@ -84,6 +299,7 @@ export const projectsData = [
   },
   {
     id: "aegisops",
+    group: "security",
     name: "AegisOps",
      image: "/aegis.png", 
     category: { en: "AI Security Audit Console & PWA", de: "KI-Sicherheitsaudit-Konsole & PWA" },
@@ -97,6 +313,7 @@ export const projectsData = [
   },
   {
     id: "nexora-agency",
+    group: "web",
     name: "Nexora Agency",
      image: "/nexora.png", 
     category: { en: "Digital Agency Platform", de: "Digitalagentur-Plattform" },
@@ -110,6 +327,7 @@ export const projectsData = [
   },
   {
     id: "bac-fel-jib-ai",
+    group: "web",
     name: "Bac Fel Jib AI",
      image: "/bac.png", 
     category: { en: "AI Educational Assistant", de: "KI-Lernassistent" },
@@ -123,6 +341,7 @@ export const projectsData = [
   },
   {
     id: "aurazur",
+    group: "web",
     name: "Aurazur",
      image: "/aurazur.png", 
     category: { en: "Luxury Real Estate Platform", de: "Premium-Immobilienplattform" },
@@ -136,6 +355,7 @@ export const projectsData = [
   },
   {
     id: "cosmos-ai",
+    group: "web",
     name: "COSMOS AI",
      image: "/cosmos.png", 
     category: { en: "Futuristic AI & Space Exploration UI", de: "Futuristisches KI- & Weltraum-UI" },
@@ -149,6 +369,7 @@ export const projectsData = [
   },
   {
     id: "aegis-security",
+    group: "security",
     name: "AEGIS SECURITY",
      image: "/aegissec.png", 
     category: { en: "Cybersecurity & Digital Protection", de: "Cybersicherheit & Datenschutz" },
