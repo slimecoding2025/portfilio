@@ -15,7 +15,7 @@ Open http://localhost:3000.
 
 ## 2. Add your own assets
 
-Put these two files in `public/` (see `public/PLACE_YOUR_ASSETS_HERE.md`):
+Put these two files in `public/`:
 
 - `profile.jpg` — your photo. Falls back to a styled placeholder automatically
   if missing.
