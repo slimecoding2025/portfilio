@@ -97,7 +97,7 @@ export const projectsData = [
       de: "Ein SOC-Dashboard mit KI-gestützter Bedrohungsanalyse.",
     },
     url: "https://aegismindx.vercel.app/",
-    tags: ["React", "Express", "Gemini API", "TypeScript"],
+    tags: ["React", "Express", "OpenRouter AI", "TypeScript"],
     accent: "violet",
   },
   {
