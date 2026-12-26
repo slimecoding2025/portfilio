@@ -16,7 +16,7 @@ const item = {
 };
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   return (
     <section
@@ -60,8 +60,8 @@ export default function Hero() {
               {t.hero.cta1}
             </a>
             <a
-              href="/cv.pdf"
-              download
+              href={lang === "de" ? "/lebenslauf.pdf" : "/cv.pdf"}
+              download={lang === "de" ? "Lebenslauf_Mouhamed_Salim_Bousmina.pdf" : "CV_Mouhamed_Salim_Bousmina.pdf"}
               className="rounded-lg border border-line px-6 py-3 text-sm font-medium text-ink transition-colors duration-200 hover:border-signal-violet/50 hover:text-signal-violet"
             >
               {t.hero.cta2}
